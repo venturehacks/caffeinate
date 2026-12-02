@@ -7,6 +7,18 @@ Important additions/changes/removals will appear here.
 
 Nothing.
 
+## 2.5.0.1 (venturehacks fork)
+
+Fork of upstream 2.5.0, published to the `wellfound` Gemfury account with `rake publish`.
+
+### Fixed
+* Token uniqueness validation is case sensitive on Rails 6.1 and later (#2)
+* Rails 7.1 deprecation: association aliases use `alias_method` instead of `alias_attribute` (#3)
+
+### Added
+* `rake publish` builds the gem and pushes it to Gemfury
+* Buildkite CI for Rails 7.0 and 7.1 (#4)
+
 ## 2.5 (August 24, 2023)
 
 ### Fixed
