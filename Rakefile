@@ -26,6 +26,6 @@ require 'bundler/gem_tasks'
 task :publish do
   sh 'gem build caffeinate.gemspec'
   # gemfury isn't in the bundle, so `bundle exec` would block its binstub
-  Bundler.with_unbundled_env { sh 'fury push caffeinate-*.gem -a wellfound' }
+  Bundler.with_unbundled_env { sh 'fury push caffeinate-*.gem --as=wellfound' }
   sh 'rm caffeinate-*.gem'
 end
